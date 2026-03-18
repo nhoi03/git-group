@@ -30,9 +30,14 @@
                 <a href="#" class="text-gray-600 hover:text-brand-dark transition">Trang chủ</a>
                 <a href="#collection" class="text-gray-600 hover:text-brand-dark transition">Bộ sưu tập</a>
                 <a href="#products" class="text-gray-600 hover:text-brand-dark transition">Sản phẩm nổi bật</a>
+                <a href="Aboutus.html?lang=vi" class="text-gray-600 hover:text-brand-dark transition">Về chúng tôi</a>
                 <a href="#" class="text-gray-600 hover:text-brand-dark transition">Liên hệ</a>
             </nav>
             <div class="flex items-center space-x-4">
+                <div class="flex items-center rounded-full border border-gray-200 overflow-hidden">
+                    <button id="lang-vi" class="px-3 py-2 text-sm font-medium text-brand-dark hover:bg-gray-100 transition">VI</button>
+                    <button id="lang-en" class="px-3 py-2 text-sm font-medium text-brand-dark hover:bg-gray-100 transition">EN</button>
+                </div>
                 <button class="text-gray-600 hover:text-brand-dark">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
@@ -214,6 +219,30 @@
             </div>
         </div>
     </footer>
+
+    <script>
+        const setLangAndGo = (lang) => {
+            localStorage.setItem('siteLang', lang);
+            const url = new URL('Aboutus.html', location.origin);
+            url.searchParams.set('lang', lang);
+            location.href = url.href;
+        };
+
+        document.getElementById('lang-vi').addEventListener('click', () => setLangAndGo('vi'));
+        document.getElementById('lang-en').addEventListener('click', () => setLangAndGo('en'));
+
+        // Highlight the selected language button
+        const currentLang = localStorage.getItem('siteLang') === 'en' ? 'en' : 'vi';
+        const highlight = (lang) => {
+            const viBtn = document.getElementById('lang-vi');
+            const enBtn = document.getElementById('lang-en');
+            viBtn.classList.toggle('bg-brand-DEFAULT', lang === 'vi');
+            viBtn.classList.toggle('text-white', lang === 'vi');
+            enBtn.classList.toggle('bg-brand-DEFAULT', lang === 'en');
+            enBtn.classList.toggle('text-white', lang === 'en');
+        };
+        highlight(currentLang);
+    </script>
 
 </body>
 </html>
