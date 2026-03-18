@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Về chúng tôi | Lumina Style</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            light: '#f3f4f6',
+                            DEFAULT: '#111827',
+                            dark: '#000000',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-800 font-sans antialiased">
+
+    <header class="bg-white shadow-sm fixed w-full z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" data-keep-lang class="text-2xl font-bold tracking-tighter text-brand-dark">Lumina<span class="text-gray-400">Style</span></a>
+            <nav class="hidden md:flex space-x-8 font-medium" aria-label="Main">
+                <a href="index.html" class="text-gray-600 hover:text-brand-dark transition" data-i18n="nav.home">Trang chủ</a>
+                <a href="#" class="text-gray-600 hover:text-brand-dark transition" data-i18n="nav.about">Về chúng tôi</a>
+                <a href="#team" class="text-gray-600 hover:text-brand-dark transition" data-i18n="nav.team">Đội ngũ</a>
+                <a href="#contact" class="text-gray-600 hover:text-brand-dark transition" data-i18n="nav.contact">Liên hệ</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <div class="flex items-center rounded-full border border-gray-200 overflow-hidden">
+                    <button id="lang-vi" class="px-3 py-2 text-sm font-medium text-brand-dark hover:bg-gray-100 transition">VI</button>
+                    <button id="lang-en" class="px-3 py-2 text-sm font-medium text-brand-dark hover:bg-gray-100 transition">EN</button>
+                </div>
+                <a href="#" class="hidden md:block bg-brand-DEFAULT text-white px-5 py-2 rounded-full hover:bg-gray-800 transition" data-i18n="nav.login">Đăng nhập</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-24 pb-16">
+        <section class="bg-brand-light">
+            <div class="container mx-auto px-4 py-16 text-center">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-brand-dark leading-tight mb-6" data-i18n="about.title">Chúng tôi là ai</h1>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto mb-10" data-i18n="about.subtitle">Lumina Style tạo ra trải nghiệm thời trang kỹ thuật số đầy cảm hứng, giúp bạn lên tiếng bằng phong cách riêng.</p>
+                <a href="index.html" data-keep-lang class="inline-block bg-brand-DEFAULT text-white px-8 py-3 rounded-full font-medium hover:bg-gray-800 transition" data-i18n="about.cta">Quay lại trang chủ</a>
+            </div>
+        </section>
+
+        <section class="container mx-auto px-4 py-16" id="team">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-4" data-i18n="about.missionTitle">Sứ mệnh của chúng tôi</h2>
+                    <p class="text-gray-600 mb-6" data-i18n="about.missionText">Chúng tôi tập trung vào chất lượng, phong cách và trách nhiệm. Mỗi sản phẩm đều được lựa chọn cẩn thận để mang đến sự thoải mái và bền vững.</p>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-start"><span class="mr-3 text-brand-DEFAULT">•</span><span data-i18n="about.value1">Thiết kế tối giản, tinh tế.</span></li>
+                        <li class="flex items-start"><span class="mr-3 text-brand-DEFAULT">•</span><span data-i18n="about.value2">Chất liệu cao cấp, thân thiện môi trường.</span></li>
+                        <li class="flex items-start"><span class="mr-3 text-brand-DEFAULT">•</span><span data-i18n="about.value3">Dịch vụ khách hàng tận tâm.</span></li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Team" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-gray-50 py-16" id="contact">
+            <div class="container mx-auto px-4">
+                <div class="max-w-3xl mx-auto text-center">
+                    <h2 class="text-3xl font-bold mb-4" data-i18n="about.contactTitle">Kết nối với chúng tôi</h2>
+                    <p class="text-gray-600 mb-10" data-i18n="about.contactText">Bạn có câu hỏi? Chúng tôi luôn sẵn sàng hỗ trợ. Gửi cho chúng tôi một tin nhắn và chúng tôi sẽ trả lời sớm nhất có thể.</p>
+                    <form class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <input type="text" placeholder="" data-i18n-placeholder="contact.name" class="border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-DEFAULT">
+                        <input type="email" placeholder="" data-i18n-placeholder="contact.email" class="border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-DEFAULT">
+                        <textarea rows="4" placeholder="" data-i18n-placeholder="contact.message" class="md:col-span-2 border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-DEFAULT"></textarea>
+                        <button type="button" class="md:col-span-2 bg-brand-DEFAULT text-white rounded-full py-3 font-semibold hover:bg-gray-800 transition" data-i18n="contact.submit">Gửi tin nhắn</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white pt-16 pb-8 border-t border-gray-200">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <a href="index.html" class="text-2xl font-bold tracking-tighter text-brand-dark mb-4 block">Lumina<span class="text-gray-400">Style</span></a>
+                    <p class="text-gray-500" data-i18n="footer.description">Mang đến cho bạn sự tự tin qua từng trang phục. Phong cách của bạn, niềm đam mê của chúng tôi.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-800 mb-4" data-i18n="footer.storeTitle">Cửa Hàng</h4>
+                    <ul class="space-y-2 text-gray-500">
+                        <li><a href="#" class="hover:text-brand-DEFAULT transition" data-i18n="footer.storeMen">Thời trang Nam</a></li>
+                        <li><a href="#" class="hover:text-brand-DEFAULT transition" data-i18n="footer.storeWomen">Thời trang Nữ</a></li>
+                        <li><a href="#" class="hover:text-brand-DEFAULT transition" data-i18n="footer.storeAccessories">Phụ kiện</a></li>
+                        <li><a href="#" class="hover:text-brand-DEFAULT transition" data-i18n="footer.storeNew">Hàng mới về</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-800 mb-4" data-i18n="footer.policyTitle">Chính Sách</h4>
+                    <ul class="space-y-2 text-gray-500">
+                        <li><a href="#" class="hover:text-brand-DEFAULT transition" data-i18n="footer.policyShipping">Chính sách vận chuyển</a></li>
+                        <li><a href="#" class="hover:text-brand-DEFAULT transition" data-i18n="footer.policyReturn">Đổi trả & Hoàn tiền</a></li>
+                        <li><a href="#" class="hover:text-brand-DEFAULT transition" data-i18n="footer.policyPrivacy">Bảo mật thông tin</a></li>
+                        <li><a href="#" class="hover:text-brand-DEFAULT transition" data-i18n="footer.policyTerms">Điều khoản sử dụng</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-800 mb-4" data-i18n="footer.contactTitle">Liên Hệ</h4>
+                    <ul class="space-y-2 text-gray-500">
+                        <li>📍 123 Đường ABC, Quận 1, TP. HCM</li>
+                        <li>📞 0123 456 789</li>
+                        <li>✉️ cskh@luminastyle.vn</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 pt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2026 Lumina Style. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const translations = {
+            en: {
+                'nav.home': 'Home',
+                'nav.about': 'About',
+                'nav.team': 'Team',
+                'nav.contact': 'Contact',
+                'nav.login': 'Sign in',
+                'about.title': 'Who we are',
+                'about.subtitle': 'Lumina Style creates a styled digital fashion experience that helps you express yourself.',
+                'about.cta': 'Back to Home',
+                'about.missionTitle': 'Our mission',
+                'about.missionText': 'We focus on quality, style, and responsibility. Every product is carefully chosen to bring comfort and sustainability.',
+                'about.value1': 'Minimal and elegant design.',
+                'about.value2': 'Premium, eco-friendly materials.',
+                'about.value3': 'Thoughtful customer service.',
+                'about.contactTitle': 'Connect with us',
+                'about.contactText': 'Have questions? We’re ready to help. Send us a message and we’ll get back to you soon.',
+                'contact.name': 'Your name',
+                'contact.email': 'Your email',
+                'contact.message': 'Your message',
+                'contact.submit': 'Send message',
+                'footer.description': 'Bringing you confidence through every outfit. Your style, our passion.',
+                'footer.storeTitle': 'Shop',
+                'footer.storeMen': 'Men',
+                'footer.storeWomen': 'Women',
+                'footer.storeAccessories': 'Accessories',
+                'footer.storeNew': 'New arrivals',
+                'footer.policyTitle': 'Policy',
+                'footer.policyShipping': 'Shipping policy',
+                'footer.policyReturn': 'Returns & refunds',
+                'footer.policyPrivacy': 'Privacy policy',
+                'footer.policyTerms': 'Terms of use',
+                'footer.contactTitle': 'Contact',
+            },
+            vi: {
+                'nav.home': 'Trang chủ',
+                'nav.about': 'Về chúng tôi',
+                'nav.team': 'Đội ngũ',
+                'nav.contact': 'Liên hệ',
+                'nav.login': 'Đăng nhập',
+                'about.title': 'Chúng tôi là ai',
+                'about.subtitle': 'Lumina Style tạo ra trải nghiệm thời trang kỹ thuật số đầy cảm hứng, giúp bạn lên tiếng bằng phong cách riêng.',
+                'about.cta': 'Quay lại trang chủ',
+                'about.missionTitle': 'Sứ mệnh của chúng tôi',
+                'about.missionText': 'Chúng tôi tập trung vào chất lượng, phong cách và trách nhiệm. Mỗi sản phẩm đều được lựa chọn cẩn thận để mang đến sự thoải mái và bền vững.',
+                'about.value1': 'Thiết kế tối giản, tinh tế.',
+                'about.value2': 'Chất liệu cao cấp, thân thiện môi trường.',
+                'about.value3': 'Dịch vụ khách hàng tận tâm.',
+                'about.contactTitle': 'Kết nối với chúng tôi',
+                'about.contactText': 'Bạn có câu hỏi? Chúng tôi luôn sẵn sàng hỗ trợ. Gửi cho chúng tôi một tin nhắn và chúng tôi sẽ trả lời sớm nhất có thể.',
+                'contact.name': 'Tên của bạn',
+                'contact.email': 'Email của bạn',
+                'contact.message': 'Nội dung tin nhắn',
+                'contact.submit': 'Gửi tin nhắn',
+                'footer.description': 'Mang đến cho bạn sự tự tin qua từng trang phục. Phong cách của bạn, niềm đam mê của chúng tôi.',
+                'footer.storeTitle': 'Cửa Hàng',
+                'footer.storeMen': 'Thời trang Nam',
+                'footer.storeWomen': 'Thời trang Nữ',
+                'footer.storeAccessories': 'Phụ kiện',
+                'footer.storeNew': 'Hàng mới về',
+                'footer.policyTitle': 'Chính Sách',
+                'footer.policyShipping': 'Chính sách vận chuyển',
+                'footer.policyReturn': 'Đổi trả & Hoàn tiền',
+                'footer.policyPrivacy': 'Bảo mật thông tin',
+                'footer.policyTerms': 'Điều khoản sử dụng',
+                'footer.contactTitle': 'Liên Hệ',
+            }
+        };
+
+        const getPreferredLang = () => {
+            const urlLang = new URLSearchParams(location.search).get('lang');
+            if (urlLang === 'en' || urlLang === 'vi') return urlLang;
+            const stored = localStorage.getItem('siteLang');
+            if (stored === 'en' || stored === 'vi') return stored;
+            return document.documentElement.lang === 'en' ? 'en' : 'vi';
+        };
+
+        const setLang = (lang) => {
+            if (!['en', 'vi'].includes(lang)) return;
+            document.documentElement.lang = lang;
+            localStorage.setItem('siteLang', lang);
+            const params = new URLSearchParams(location.search);
+            params.set('lang', lang);
+            history.replaceState(null, '', `${location.pathname}?${params.toString()}`);
+
+            // Keep the selected language in links that return to the home page
+            document.querySelectorAll('[data-keep-lang]').forEach((el) => {
+                const url = new URL(el.getAttribute('href'), location.origin);
+                url.searchParams.set('lang', lang);
+                el.setAttribute('href', url.pathname + '?' + url.searchParams.toString());
+            });
+
+            document.querySelectorAll('[data-i18n]').forEach((el) => {
+                const key = el.getAttribute('data-i18n');
+                if (key && translations[lang][key]) {
+                    el.textContent = translations[lang][key];
+                }
+            });
+
+            document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+                const key = el.getAttribute('data-i18n-placeholder');
+                if (key && translations[lang][key]) {
+                    el.setAttribute('placeholder', translations[lang][key]);
+                }
+            });
+
+            document.querySelectorAll('[data-i18n-href]').forEach((el) => {
+                const key = el.getAttribute('data-i18n-href');
+                if (key && translations[lang][key]) {
+                    el.setAttribute('href', translations[lang][key]);
+                }
+            });
+
+            document.getElementById('lang-vi').classList.toggle('bg-brand-DEFAULT', lang === 'vi');
+            document.getElementById('lang-vi').classList.toggle('text-white', lang === 'vi');
+            document.getElementById('lang-en').classList.toggle('bg-brand-DEFAULT', lang === 'en');
+            document.getElementById('lang-en').classList.toggle('text-white', lang === 'en');
+        };
+
+        document.getElementById('lang-vi').addEventListener('click', () => setLang('vi'));
+        document.getElementById('lang-en').addEventListener('click', () => setLang('en'));
+
+        setLang(getPreferredLang());
+    </script>
+</body>
+</html>
