@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Style | Cửa Hàng Quần Áo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            light: '#f3f4f6',
+                            DEFAULT: '#111827',
+                            dark: '#000000',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-800 font-sans antialiased">
+
+    <header class="bg-white shadow-sm fixed w-full z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-tighter text-brand-dark">Lumina<span class="text-gray-400">Style</span></a>
+            <nav class="hidden md:flex space-x-8 font-medium">
+                <a href="#" class="text-gray-600 hover:text-brand-dark transition">Trang chủ</a>
+                <a href="#collection" class="text-gray-600 hover:text-brand-dark transition">Bộ sưu tập</a>
+                <a href="#products" class="text-gray-600 hover:text-brand-dark transition">Sản phẩm nổi bật</a>
+                <a href="#" class="text-gray-600 hover:text-brand-dark transition">Liên hệ</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <button class="text-gray-600 hover:text-brand-dark">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                    </svg>
+                </button>
+                <a href="#" class="hidden md:block bg-brand-DEFAULT text-white px-5 py-2 rounded-full hover:bg-gray-800 transition">Đăng nhập</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative pt-24 pb-12 md:pt-32 md:pb-24 lg:pb-32 bg-brand-light">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 md:pr-12 text-center md:text-left z-10">
+                <span class="text-sm font-semibold tracking-wider text-gray-500 uppercase mb-4 block">Bộ sưu tập Mùa Hè 2026</span>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-brand-dark leading-tight mb-6">
+                    Định hình phong cách <br> của riêng bạn
+                </h1>
+                <p class="text-lg text-gray-600 mb-8">
+                    Khám phá những xu hướng thời trang mới nhất. Thiết kế tối giản, chất liệu cao cấp và sự thoải mái tuyệt đối cho mọi khoảnh khắc.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 justify-center md:justify-start">
+                    <a href="#products" class="bg-brand-DEFAULT text-white px-8 py-3 rounded-full font-medium hover:bg-gray-800 transition text-center">Mua sắm ngay</a>
+                    <a href="#collection" class="bg-white text-brand-DEFAULT border border-gray-300 px-8 py-3 rounded-full font-medium hover:bg-gray-50 transition text-center">Xem lookbook</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 mt-12 md:mt-0">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Thời trang nữ" class="rounded-2xl shadow-2xl object-cover h-[500px] w-full">
+            </div>
+        </div>
+    </section>
+
+    <section id="collection" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Danh mục mua sắm</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="relative group overflow-hidden rounded-xl cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Thời trang Nam" class="w-full h-80 object-cover transform group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-black bg-opacity-30 flex items-center justify-center">
+                        <h3 class="text-white text-2xl font-bold tracking-wider">NAM</h3>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden rounded-xl cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Thời trang Nữ" class="w-full h-80 object-cover transform group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-black bg-opacity-30 flex items-center justify-center">
+                        <h3 class="text-white text-2xl font-bold tracking-wider">NỮ</h3>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden rounded-xl cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Phụ kiện" class="w-full h-80 object-cover transform group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-black bg-opacity-30 flex items-center justify-center">
+                        <h3 class="text-white text-2xl font-bold tracking-wider">PHỤ KIỆN</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-end mb-10">
+                <div>
+                    <h2 class="text-3xl font-bold mb-2">Sản phẩm nổi bật</h2>
+                    <p class="text-gray-600">Những món đồ được yêu thích nhất tuần này</p>
+                </div>
+                <a href="#" class="hidden md:inline-block text-brand-DEFAULT font-medium hover:underline">Xem tất cả &rarr;</a>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white rounded-xl shadow-sm hover:shadow-md transition p-4">
+                    <div class="relative mb-4 overflow-hidden rounded-lg">
+                        <span class="absolute top-2 left-2 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded z-10">-20%</span>
+                        <img src="https://images.unsplash.com/photo-1551028719-01c1eb562a45?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Áo khoác denim" class="w-full h-64 object-cover hover:scale-105 transition duration-300">
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-1">Áo Khoác Denim Cổ Điển</h3>
+                    <div class="flex justify-between items-center mt-2">
+                        <div>
+                            <span class="text-lg font-bold text-brand-dark">850.000₫</span>
+                            <span class="text-sm text-gray-400 line-through ml-2">1.050.000₫</span>
+                        </div>
+                        <button class="bg-gray-100 p-2 rounded-full hover:bg-brand-DEFAULT hover:text-white transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" /></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-sm hover:shadow-md transition p-4">
+                    <div class="relative mb-4 overflow-hidden rounded-lg">
+                        <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Áo thun basic" class="w-full h-64 object-cover hover:scale-105 transition duration-300">
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-1">Áo Thun Cotton Basic</h3>
+                    <div class="flex justify-between items-center mt-2">
+                        <span class="text-lg font-bold text-brand-dark">250.000₫</span>
+                        <button class="bg-gray-100 p-2 rounded-full hover:bg-brand-DEFAULT hover:text-white transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" /></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-sm hover:shadow-md transition p-4">
+                    <div class="relative mb-4 overflow-hidden rounded-lg">
+                        <img src="https://images.unsplash.com/photo-1596755094514-f87e32f6b717?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Sơ mi lụa" class="w-full h-64 object-cover hover:scale-105 transition duration-300">
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-1">Sơ Mi Lụa Mềm Mại</h3>
+                    <div class="flex justify-between items-center mt-2">
+                        <span class="text-lg font-bold text-brand-dark">550.000₫</span>
+                        <button class="bg-gray-100 p-2 rounded-full hover:bg-brand-DEFAULT hover:text-white transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" /></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-sm hover:shadow-md transition p-4">
+                    <div class="relative mb-4 overflow-hidden rounded-lg">
+                        <span class="absolute top-2 left-2 bg-brand-DEFAULT text-white text-xs font-bold px-2 py-1 rounded z-10">MỚI</span>
+                        <img src="https://images.unsplash.com/photo-1591369822096-111135b4aa1c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Quần ống rộng" class="w-full h-64 object-cover hover:scale-105 transition duration-300">
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-1">Quần Tây Ống Rộng</h3>
+                    <div class="flex justify-between items-center mt-2">
+                        <span class="text-lg font-bold text-brand-dark">620.000₫</span>
+                        <button class="bg-gray-100 p-2 rounded-full hover:bg-brand-DEFAULT hover:text-white transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" /></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 text-center md:hidden">
+                <a href="#" class="inline-block border border-brand-DEFAULT text-brand-DEFAULT px-6 py-2 rounded-full font-medium hover:bg-brand-light transition">Xem tất cả sản phẩm</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-brand-DEFAULT text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">Đăng ký nhận ưu đãi</h2>
+            <p class="text-gray-300 mb-8 max-w-2xl mx-auto">Nhận ngay mã giảm giá 15% cho đơn hàng đầu tiên và cập nhật những bộ sưu tập mới nhất từ chúng tôi.</p>
+            <form class="max-w-md mx-auto flex flex-col sm:flex-row gap-3">
+                <input type="email" placeholder="Nhập email của bạn..." class="flex-1 px-4 py-3 rounded-full text-gray-800 focus:outline-none focus:ring-2 focus:ring-gray-400">
+                <button type="button" class="bg-white text-brand-DEFAULT font-bold px-6 py-3 rounded-full hover:bg-gray-100 transition">Đăng ký</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-white pt-16 pb-8 border-t border-gray-200">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <a href="#" class="text-2xl font-bold tracking-tighter text-brand-dark mb-4 block">Lumina<span class="text-gray-400">Style</span></a>
+                    <p class="text-gray-500 mb-4">Mang đến cho bạn sự tự tin qua từng trang phục. Phong cách của bạn, niềm đam mê của chúng tôi.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-800 mb-4">Cửa Hàng</h4>
+                    <ul class="space-y-2 text-gray-500">
+                        <li><a href="#" class="hover:text-brand-DEFAULT transition">Thời trang Nam</a></li>
+                        <li><a href="#" class="hover:text-brand-DEFAULT transition">Thời trang Nữ</a></li>
+                        <li><a href="#" class="hover:text-brand-DEFAULT transition">Phụ kiện</a></li>
+                        <li><a href="#" class="hover:text-brand-DEFAULT transition">Hàng mới về</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-800 mb-4">Chính Sách</h4>
+                    <ul class="space-y-2 text-gray-500">
+                        <li><a href="#" class="hover:text-brand-DEFAULT transition">Chính sách vận chuyển</a></li>
+                        <li><a href="#" class="hover:text-brand-DEFAULT transition">Đổi trả & Hoàn tiền</a></li>
+                        <li><a href="#" class="hover:text-brand-DEFAULT transition">Bảo mật thông tin</a></li>
+                        <li><a href="#" class="hover:text-brand-DEFAULT transition">Điều khoản sử dụng</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-800 mb-4">Liên Hệ</h4>
+                    <ul class="space-y-2 text-gray-500">
+                        <li>📍 123 Đường ABC, Quận 1, TP. HCM</li>
+                        <li>📞 0123 456 789</li>
+                        <li>✉️ cskh@luminastyle.vn</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 pt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2026 Lumina Style. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
